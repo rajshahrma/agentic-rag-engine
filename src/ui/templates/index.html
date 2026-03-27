@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Agentic RAG Engine</title>
+</head>
+<body>
+    <h1>Agentic RAG Engine</h1>
+
+    <form method="post" action="/ask">
+        <input type="text" name="query" placeholder="Ask something..." style="width:300px;">
+        <button type="submit">Ask</button>
+    </form>
+
+    {% if query %}
+        <h3>Query:</h3>
+        <p>{{ query }}</p>
+
+        <h3>Response:</h3>
+        <p>{{ response }}</p>
+    {% endif %}
+</body>
+</html>
